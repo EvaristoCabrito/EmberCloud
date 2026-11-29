@@ -14,7 +14,10 @@ if not exist "%EXE%" (
   goto :fim
 )
 
-set "GROUND=%ART%\ground\ground-v81-torre-madeira-v01.pak"
+set "GROUND=%ART%\ground\ground-v84-elysyanground.pak"
+if not exist "%GROUND%" set "GROUND=%ART%\ground\ground-v83-elysiana-testmap.pak"
+if not exist "%GROUND%" set "GROUND=%ART%\ground\ground-v82-farol-chao-v02.pak"
+if not exist "%GROUND%" set "GROUND=%ART%\ground\ground-v81-torre-madeira-v01.pak"
 if not exist "%GROUND%" set "GROUND=%ART%\ground\ground-v80-farol-panorama-alpha-v01.pak"
 if not exist "%GROUND%" set "GROUND=%ART%\ground\ground-v77-random-encounters-v01.pak"
 if not exist "%GROUND%" set "GROUND=%ART%\ground\ground-v78-cemetery-makeover-v01.pak"
@@ -87,7 +90,8 @@ if not exist "%GROUND%" set "GROUND=%ART%\ground\ground-v4.pak"
 if not exist "%GROUND%" set "GROUND=%ART%\ground\ground-v3.pak"
 if not exist "%GROUND%" set "GROUND=%ART%\ground\ground-v2.pak"
 if not exist "%GROUND%" set "GROUND=%ART%\ground\ground.pak"
-set "MESHES=%ART%\meshes\props-v51.pak"
+set "MESHES=%ART%\meshes\props-v52.pak"
+if not exist "%MESHES%" set "MESHES=%ART%\meshes\props-v51.pak"
 if not exist "%MESHES%" set "MESHES=%ART%\meshes\props-v50.pak"
 if not exist "%MESHES%" set "MESHES=%ART%\meshes\props-v49.pak"
 if not exist "%MESHES%" set "MESHES=%ART%\meshes\props-v48.pak"
@@ -125,15 +129,11 @@ if not exist "%MESHES%" set "MESHES=%ART%\meshes\props-v3.pak"
 if not exist "%MESHES%" set "MESHES=%ART%\meshes\props-v2.pak"
 if not exist "%MESHES%" set "MESHES=%ART%\meshes\props.pak"
 set "MESHES_EXTRA=%ART%\meshes\material-overhaul-v03.pak"
-rem battle.pak = o pacote de sprites atual (cada mudanca de sprite e cozinhada nele); battle-v2.pak (19/10) so se faltar
-rem battle-new.pak = um pacote cozinhado com o jogo aberto (o battle.pak preso): entra no lugar dele aqui, o anterior guardado com a data
-if not exist "%ART%\sprites\battle-new.pak" goto :semnovo
-for /f %%D in ('powershell -NoProfile -Command "Get-Date -Format yyyyMMdd-HHmm"') do set "STAMP=%%D"
-move /y "%ART%\sprites\battle.pak" "%ART%\sprites\battle-%STAMP%-antes.pak" >nul
-move /y "%ART%\sprites\battle-new.pak" "%ART%\sprites\battle.pak" >nul
-:semnovo
+rem battle.pak = o pacote de sprites atual (cada mudanca de sprite e cozinhada nele)
+rem battle-new.pak = um pacote cozinhado com o jogo aberto (o battle.pak preso): entra no lugar dele aqui e o anterior vai embora
+rem (o usuario, 2026-11-21: nada de guardar pacotes antigos; eram 54 copias, 204,6 GB)
+if exist "%ART%\sprites\battle-new.pak" move /y "%ART%\sprites\battle-new.pak" "%ART%\sprites\battle.pak" >nul
 set "SPRITES=%ART%\sprites\battle.pak"
-if not exist "%SPRITES%" set "SPRITES=%ART%\sprites\battle-v2.pak"
 set "HEROES="
 if exist "%ART%\scenes\roster.json" set "HEROES=--heroes %ART%\scenes\roster.json"
 

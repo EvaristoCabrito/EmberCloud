@@ -1,17 +1,22 @@
 {
- "build/sprites/battle.pak": {
-  "size": 9248444944,
-  "sha256": "93411be2e5d4aac8062bec4a8eabfca80ff6a4a13b2bc49487dac877bd5ceb35",
-  "parts": 99
- },
- "build/ground/ground-v81-torre-madeira-v01.pak": {
-  "size": 1260875434,
-  "sha256": "d9b503018295466e969558df82c051b5768bfedbd74a548109b6fcc0f0469051",
+ "build/ground/ground-v84-elysyanground.pak": {
+  "size": 1269103856,
+  "sha256": "c7e32d507f5c968bf40e39139bf85100fd24e17a433d19295d4da545c40a4ee5",
   "parts": 14
  },
- "build/meshes/props-v51.pak": {
-  "size": 1980798046,
-  "sha256": "196063cd962264ea302c42606a8a162ae8ff352c7759255c0bbb08e61b548ab5",
+ "build/meshes/props-v52.pak": {
+  "size": 1980865041,
+  "sha256": "e232edfab68b372a39a9a638964832640d68deed7585afafa8fd202a34b21d6d",
   "parts": 21
+ },
+ "build/meshes/material-overhaul-v03.pak": {
+  "size": 262812114,
+  "sha256": "0aa0902a9e0bd27c6a5d9ca1155573874c19f32377ee48a8cf01aba42b911b90",
+  "parts": 3
+ },
+ "build/sprites/battle.pak": {
+  "size": 21013596016,
+  "sha256": "b2e04b94918c3078d3dcd2a99b67e70b99e85c10e424cd3f373afa44e49909fd",
+  "parts": 223
  }
 }
