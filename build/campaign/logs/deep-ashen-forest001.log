@@ -1,0 +1,23 @@
+deep-ashen-forest: campaign map, 6 heroes (none added)
+deep-ashen-forest: 2 cards, 12 models, 0 architecture, 13 units; skipped {"no definition: ember-nature-ancient-tree-roots":2,"no definition: ember-nature-rotten-fallen-log":2,"no definition: ember-nature-exposed-roots":2,"no definition: ember-nature-root-arch":1,"no definition: ember-nature-lichen-rocks":2,"no definition: ember-nature-dense-bush":1}
+deep-ashen-forest001.scene.json: measured 2 images
+C:\EmberEngine\content\game\src\game\data.ts:2659
+    hp: cls.hp + g.hp * n,
+            ^
+
+TypeError: Cannot read properties of undefined (reading 'hp')
+    at Module.statsFor (C:\EmberEngine\content\game\src\game\data.ts:2659:13)
+    at spawnUnit (C:\EmberEngine\content\game\src\game\engine.ts:308:37)
+    at C:\EmberEngine\content\game\src\game\engine.ts:929:93
+    at Array.map (<anonymous>)
+    at new BattleEngine (C:\EmberEngine\content\game\src\game\engine.ts:929:79)
+    at C:\EmberEngine\tools\scripts\engine2\export_battle.ts:122:16
+    at ViteNodeRunner.runModule (file:///C:/EmberEngine/content/game/node_modules/vite-node/dist/client.mjs:399:5)
+    at ViteNodeRunner.directRequest (file:///C:/EmberEngine/content/game/node_modules/vite-node/dist/client.mjs:381:5)
+    at ViteNodeRunner.cachedRequest (file:///C:/EmberEngine/content/game/node_modules/vite-node/dist/client.mjs:206:14)
+    at ViteNodeRunner.executeFile (file:///C:/EmberEngine/content/game/node_modules/vite-node/dist/client.mjs:169:12)
+
+Node.js v24.20.0
+deep-ashen-forest: campaign map, 6 heroes (none added)
+deep-ashen-forest001: 2 cards, 22 models, 0 architecture, 13 units; skipped {}
+deep-ashen-forest001: 60x48, 13 units
