@@ -15,8 +15,18 @@
   "parts": 3
  },
  "build/sprites/battle.pak": {
-  "size": 21013596016,
-  "sha256": "b2e04b94918c3078d3dcd2a99b67e70b99e85c10e424cd3f373afa44e49909fd",
-  "parts": 223
+  "size": 44781781977,
+  "sha256": "2d490ed837af79837fc77e34051d8a311753c57137d68e27ca349ffeb6459555",
+  "parts": 475
+ },
+ "build/meshes/material-overhaul-v09-without-guardian-relief-v01.pak": {
+  "size": 276254590,
+  "sha256": "9bf43114fb8feddd9142095c1dbd47bdb1c6df9417c97ff094dd5554fcd5852b",
+  "parts": 3
+ },
+ "build/meshes/status-farmlands-v5-props-v01.pak": {
+  "size": 328335543,
+  "sha256": "10f3042e3f6f3a6d430595fe09f5e05fc2c41e8f57be635954fa6889da7b3e45",
+  "parts": 4
  }
 }
