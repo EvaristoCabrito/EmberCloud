@@ -1,0 +1,112 @@
+{
+  "about": "The title menu's Créditos window (apps/sandbox/EmberMenus.h CreditsModal): blocks top to bottom. game = the big name; p = a line (strong: centred, bright); h3 = a section heading; entry = a name in bold and its lines (url lines in the accent colour).",
+  "pt": { "title": "Créditos", "close": "Fechar" },
+  "en": { "title": "Credits", "close": "Close" },
+  "blocks": [
+    { "t": "game", "text": "EMBER ASHES" },
+    { "t": "p", "text": "Developed by Unlimited Data Games", "strong": true },
+    { "t": "h3", "text": "Proprietary Technologies" },
+    { "t": "entry", "name": "Ember Engine", "lines": [
+      "Proprietary game engine developed by Unlimited Data Games."
+    ] },
+    { "t": "entry", "name": "MateforU", "lines": [
+      "Proprietary GPU-accelerated video matting, temporal alpha refinement and sprite extraction technology developed by Unlimited Data Games, specifically designed for the Ember Ashes production pipeline."
+    ] },
+    { "t": "h3", "text": "Third-Party Assets & Technologies" },
+    { "t": "entry", "name": "Poly Haven", "lines": [
+      "Selected environmental assets, 3D models, textures and materials provided by Poly Haven and its contributing artists.",
+      "Creative Commons CC0 1.0 Universal."
+    ], "url": "https://polyhaven.com" },
+    { "t": "h3", "text": "Open-Source Libraries" },
+    { "t": "entry", "name": "Dear ImGui", "lines": [
+      "MIT License."
+    ], "url": "https://github.com/ocornut/imgui" },
+    { "t": "entry", "name": "SDL3", "lines": [
+      "zlib License."
+    ], "url": "https://libsdl.org" },
+    { "t": "entry", "name": "volk", "lines": [
+      "MIT License."
+    ], "url": "https://github.com/zeux/volk" },
+    { "t": "entry", "name": "Vulkan Memory Allocator", "lines": [
+      "MIT License."
+    ], "url": "https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator" },
+    { "t": "entry", "name": "GLM", "lines": [
+      "MIT License."
+    ], "url": "https://github.com/g-truc/glm" },
+    { "t": "entry", "name": "nlohmann/json", "lines": [
+      "MIT License."
+    ], "url": "https://github.com/nlohmann/json" },
+    { "t": "entry", "name": "meshoptimizer", "lines": [
+      "MIT License."
+    ], "url": "https://github.com/zeux/meshoptimizer" },
+    { "t": "entry", "name": "stb_image, stb_image_write", "lines": [
+      "MIT License (or public domain)."
+    ], "url": "https://github.com/nothings/stb" },
+    { "t": "entry", "name": "lunasvg and plutovg", "lines": [
+      "MIT License."
+    ], "url": "https://github.com/sammycage/lunasvg" },
+    { "t": "entry", "name": "three.js", "lines": [
+      "MIT License. Ported parts of its geometry, math and tone mapping."
+    ], "url": "https://github.com/mrdoob/three.js" },
+    { "t": "entry", "name": "earcut", "lines": [
+      "ISC License."
+    ], "url": "https://github.com/mapbox/earcut" },
+    { "t": "entry", "name": "Zstandard", "lines": [
+      "BSD 3-Clause License."
+    ], "url": "https://github.com/facebook/zstd" },
+    { "t": "entry", "name": "dav1d", "lines": [
+      "BSD 2-Clause License."
+    ], "url": "https://code.videolan.org/videolan/dav1d" },
+    { "t": "entry", "name": "libwebm", "lines": [
+      "BSD 3-Clause License."
+    ], "url": "https://github.com/webmproject/libwebm" },
+    { "t": "entry", "name": "Opus", "lines": [
+      "BSD 3-Clause License."
+    ], "url": "https://gitlab.xiph.org/xiph/opus" },
+    { "t": "h3", "text": "Fonts & Icons" },
+    { "t": "entry", "name": "Figtree", "lines": [
+      "Font. SIL Open Font License 1.1."
+    ] },
+    { "t": "entry", "name": "Newsreader", "lines": [
+      "Font. SIL Open Font License 1.1."
+    ] },
+    { "t": "entry", "name": "Pirata One", "lines": [
+      "Font. SIL Open Font License 1.1."
+    ] },
+    { "t": "entry", "name": "Lucide Icons", "lines": [
+      "Icons. ISC License."
+    ], "url": "https://lucide.dev" },
+    { "t": "h3", "text": "3D Models (Creative Commons Attribution 4.0)" },
+    { "t": "entry", "name": "Ruined Stone Bridge, Broken Arch", "lines": [
+      "by Pigcraft. CC BY 4.0."
+    ], "url": "https://sketchfab.com/3d-models/ruined-stone-bridge-broken-arch-57fa861b90ff4793bccf7930a43c8bd0" },
+    { "t": "entry", "name": "Pine Forest at Sunset", "lines": [
+      "by Jagobo. CC BY 4.0."
+    ], "url": "https://sketchfab.com/3d-models/pine-forest-at-sunset-bef89be6b189456095db79107045d726" },
+    { "t": "entry", "name": "White Oak Trees", "lines": [
+      "by Jagobo. CC BY 4.0."
+    ], "url": "https://sketchfab.com/3d-models/white-oak-trees-aedc236561c14d239788523d86a8a63c" },
+    { "t": "entry", "name": "Scanned Plants and Grass (Free Download)", "lines": [
+      "by Kless. CC BY 4.0."
+    ], "url": "https://sketchfab.com/3d-models/scanned-plants-and-grass-free-download-d0fbc8fecfbb40bf9029bc97b6e9e122" },
+    { "t": "entry", "name": "Grass Patches - Circle", "lines": [
+      "by brandon_grey. CC BY 4.0."
+    ], "url": "https://sketchfab.com/3d-models/grass-patches-circle-662f27b14f994054bfdf841317dee7f8" },
+    { "t": "entry", "name": "Free Old Tree Stump", "lines": [
+      "by Vitalii Yevsovych. CC BY 4.0."
+    ], "url": "https://sketchfab.com/3d-models/free-old-tree-stump-5adad1db79404dd1983f82af4417b0e8" },
+    { "t": "entry", "name": "Medieval Round Shield", "lines": [
+      "by Yue96euY. CC BY 4.0."
+    ], "url": "https://sketchfab.com/3d-models/medieval-round-shield-0df9a08552ce4bfca46d6ae686b46e0e" },
+    { "t": "entry", "name": "The Majestic Sword of Golden Blood (Game-Ready)", "lines": [
+      "by nodgerty. CC BY 4.0."
+    ], "url": "https://sketchfab.com/3d-models/the-majestic-sword-of-golden-blood-game-ready-d30c32d54aca476a8e817345580c6aaa" },
+    { "t": "entry", "name": "Abandoned Shack in the Swamp", "lines": [
+      "by Nicholas-3D. CC BY 4.0."
+    ], "url": "https://sketchfab.com/3d-models/abandoned-shack-in-the-swamp-239d3944c03d4f9b8d0413d3382deab3" },
+    { "t": "p", "text": "The full license texts of the third-party software and fonts are in the file THIRD_PARTY_NOTICES.txt, delivered with the game." },
+    { "t": "h3", "text": "Special Thanks" },
+    { "t": "p", "text": "To the independent artists, researchers, open-source developers and contributors whose work helps bring the world of Mordavia to life." },
+    { "t": "p", "text": "© Unlimited Data Games. All rights reserved.", "strong": true }
+  ]
+}
